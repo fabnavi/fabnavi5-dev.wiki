@@ -33,13 +33,11 @@ Welcome to the fabnavi5-dev wiki!
        ├── Rakefile
 ```
 
-##update
-
 ##check
 
 Vagrantを起動して, Railsを立ち上げます
 ```sh
-$ vagrant up
+$ vagrant up (初回のみ)
 $ vagrant ssh
 $ cd fabnavi5
 $ rails s -b 0.0.0.0
