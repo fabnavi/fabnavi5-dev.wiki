@@ -6,6 +6,32 @@ Welcome to the fabnavi5-dev wiki!
 * [Directory Structure](https://github.com/fabnavi/fabnavi5-dev/wiki#directory-structure)
 
 
+##fabnavを最新状態にするには
+
+fabnavi5-dev(開発環境の更新)
+```sh
+$ cd fabnavi-dev
+$ git pull origin master
+$ vagrant up
+$ vagrant provision
+```
+
+fabnavi5 (ローカルマシンから本体の更新)
+```sh
+$ cd data
+$ git pull origin master
+$ vagrant up
+$ vagrant ssh
+$ cd fabnavi5
+$ bundle install
+$ bundle exec rake db:migrate 
+$ npm instal
+```
+もし ```bundle exec rake db:migrate``` うまくいかなかったら, データベースを消してもっかいつくってみる
+```sh
+bundle exec rake db:drop
+bundle exec rake db:setup
+```
 
 ##Directory Structure
 
@@ -45,7 +71,7 @@ Vagrantを起動して, Railsを立ち上げます
 $ vagrant up (初回のみ)
 $ vagrant ssh
 $ cd fabnavi5
-$ rails s -b 0.0.0.0
+$ bundle exec rails s -b 0.0.0.0
 ```
 
 FirefoxなどのWebプラウザを立ち上げて
@@ -86,5 +112,5 @@ $ vagrant ssh
 $ cd fabnavi5
 $ bundle install
 $ npm install
-$ rake db:setup
+$ bundle exec rake db:setup
 ```
