@@ -1,6 +1,11 @@
 Welcome to the fabnavi5-dev wiki!
 
 # fabnavi5-dev
+* [Fabnavi Setup](https://github.com/fabnavi/fabnavi5-dev/wiki#setup)
+* [Browse](https://github.com/fabnavi/fabnavi5-dev/wiki#check)
+* [Directory Structure](https://github.com/fabnavi/fabnavi5-dev/wiki#directory-structure)
+
+
 
 ##Directory Structure
 
