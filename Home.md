@@ -66,12 +66,15 @@ bundle exec rake db:setup
 
 ##check
 
-Vagrantを起動して, Railsを立ち上げます
+Vagrantを起動して, Railsとgulpを立ち上げます
 ```sh
 $ vagrant up (初回のみ)
 $ vagrant ssh
 $ cd fabnavi5
+$ tmux
 $ bundle exec rails s -b 0.0.0.0
+$ C-a c
+$ npm start
 ```
 
 FirefoxなどのWebプラウザを立ち上げて
@@ -112,5 +115,8 @@ $ vagrant ssh
 $ cd fabnavi5
 $ bundle install
 $ npm install
+$ tmux
 $ bundle exec rake db:setup
+$ C-a c
+$ npm start
 ```
