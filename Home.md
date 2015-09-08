@@ -69,10 +69,8 @@ $ vagrant ssh
 $ cd fabnavi5
 $ bundle install
 $ npm install
-$ tmux
 $ bundle exec rake db:setup
-$ C-a c
-$ npm start
+$ npm run build
 ```
 
 ##browse
@@ -82,10 +80,8 @@ Vagrantを起動して, Railsとgulpを立ち上げます
 $ vagrant up (初回のみ)
 $ vagrant ssh
 $ cd fabnavi5
-$ tmux
 $ bundle exec rails s -b 0.0.0.0
-$ C-a c
-$ npm start
+
 ```
 
 FirefoxなどのWebプラウザを立ち上げて
@@ -113,9 +109,23 @@ $ cd fabnavi5
 $ bundle install
 $ bundle exec rake db:migrate 
 $ npm instal
+$ npm run build
 ```
 もし ```bundle exec rake db:migrate``` うまくいかなかったら, データベースを消してもっかいつくってみる
 ```sh
 bundle exec rake db:drop
 bundle exec rake db:setup
 ```
+
+##js開発時
+```sh
+$ vagrant up
+$ vagrant ssh
+$ cd fabnavi5
+$ tmux 
+$ bundle exec guard
+$ C-a c
+$ npm start
+$ bundle exec rails s -b 0.0.0.0
+```
+別途ブラウザにlivereload addonを入れてください
