@@ -2,36 +2,8 @@ Welcome to the fabnavi5-dev wiki!
 
 # fabnavi5-dev
 * [Fabnavi Setup](https://github.com/fabnavi/fabnavi5-dev/wiki#setup)
-* [Browse](https://github.com/fabnavi/fabnavi5-dev/wiki#check)
+* [Browse](https://github.com/fabnavi/fabnavi5-dev/wiki#browse)
 * [Directory Structure](https://github.com/fabnavi/fabnavi5-dev/wiki#directory-structure)
-
-
-##fabnavを最新状態にするには
-
-fabnavi5-dev(開発環境の更新)
-```sh
-$ cd fabnavi-dev
-$ git pull origin master
-$ vagrant up
-$ vagrant provision
-```
-
-fabnavi5 (ローカルマシンから本体の更新)
-```sh
-$ cd data
-$ git pull origin master
-$ vagrant up
-$ vagrant ssh
-$ cd fabnavi5
-$ bundle install
-$ bundle exec rake db:migrate 
-$ npm instal
-```
-もし ```bundle exec rake db:migrate``` うまくいかなかったら, データベースを消してもっかいつくってみる
-```sh
-bundle exec rake db:drop
-bundle exec rake db:setup
-```
 
 ##Directory Structure
 
@@ -63,24 +35,6 @@ bundle exec rake db:setup
        ├── README.rdoc
        ├── Rakefile
 ```
-
-##check
-
-Vagrantを起動して, Railsとgulpを立ち上げます
-```sh
-$ vagrant up (初回のみ)
-$ vagrant ssh
-$ cd fabnavi5
-$ tmux
-$ bundle exec rails s -b 0.0.0.0
-$ C-a c
-$ npm start
-```
-
-FirefoxなどのWebプラウザを立ち上げて
-``` http://192.168.33.10:3000 ```
-にアクセスしてください
-
 
 ##setup
 下記のものをインストールしてください。
@@ -119,4 +73,49 @@ $ tmux
 $ bundle exec rake db:setup
 $ C-a c
 $ npm start
+```
+
+##browse
+
+Vagrantを起動して, Railsとgulpを立ち上げます
+```sh
+$ vagrant up (初回のみ)
+$ vagrant ssh
+$ cd fabnavi5
+$ tmux
+$ bundle exec rails s -b 0.0.0.0
+$ C-a c
+$ npm start
+```
+
+FirefoxなどのWebプラウザを立ち上げて
+``` http://192.168.33.10:3000 ```
+にアクセスしてください
+
+
+##fabnavを最新状態にするには
+
+fabnavi5-dev(開発環境の更新)
+```sh
+$ cd fabnavi-dev
+$ git pull origin master
+$ vagrant up
+$ vagrant provision
+```
+
+fabnavi5 (ローカルマシンから本体の更新)
+```sh
+$ cd data
+$ git pull origin master
+$ vagrant up
+$ vagrant ssh
+$ cd fabnavi5
+$ bundle install
+$ bundle exec rake db:migrate 
+$ npm instal
+```
+もし ```bundle exec rake db:migrate``` うまくいかなかったら, データベースを消してもっかいつくってみる
+```sh
+bundle exec rake db:drop
+bundle exec rake db:setup
 ```
