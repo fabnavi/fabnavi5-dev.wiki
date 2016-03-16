@@ -13,3 +13,10 @@
 4. Livereloadが発火すると, ブラウザがreloadされる
 5. 幸せになれる（はず）
 
+
+##Setup
+- ``` $ rails s -b 0.0.0.0 ``` Rails Serverを起動
+- ``` $ npm start ``` [(gulpがキックされる)](https://github.com/fabnavi/fabnavi5/blob/master/package.json#L39)
+- ``` $ guard ``` [watchする対象を変えたりもできる](https://github.com/fabnavi/fabnavi5/blob/master/Guardfile#L72)
+
+あとは, 好きなだけ ``` app/assets/javascripts/client/**/*.js ``` をいじるだけ！！
