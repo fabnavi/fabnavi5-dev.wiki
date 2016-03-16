@@ -53,13 +53,20 @@ See => [Flux](http://facebook.github.io/flux/).
 だいたい[Observer Pattern](https://ja.wikipedia.org/wiki/Observer_%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3) の各オブジェクトにいい感じの名前をつけてるだけ。
 
 ###登場人物
-* Store 
-* Action
-* Dispatcher
-* View
+* Store データの保存場所
+* Action 飛び交うイベントみたいなやつ
+* Dispatcher Actionをdispatchして各Storeに投げつける
+* View StoreのデータをDOMにして表示する
 
+###流れ
+1. keyEventやServerからデータが帰ってきたりすると, ActionCreatorがActionを作って発火
+2. Dispatcherが適切なStoreにActionを投げつける(むしろ, StoreのCallbackをDispatcherに登録しておく)
+3. StoreがActionを受け取り, Storeの中のデータを変更する
+4. ViewはStoreの変更をwatchしていて, Storeが変更されるとViewが勝手に変更される
 
+重要な事は責任の分離, つまり誰が何を処理すべきかということを明確にすること。
 
+ 
 ## on VM
 * VirtualMachine ( vagrant ssh するとここに入れる )
 ```
