@@ -2,8 +2,12 @@
 - Rails Serverが立ち上がってること ``` $rails s -b 0.0.0.0 ```
 - jsが ``` $ npm build ``` とかでビルドされて ```app/assets/javascripts/dist/client/bundle.js``` が生成されている事
 
-##Livereload 
+#Livereload 
 > LiveReload 2 proudly presents… The Web Developer Wonderland
+
+### Instal Livereload For Firefox
+[Download](http://stackoverflow.com/questions/8710613/livereload-not-working-guard-firefox)
+なんかいろいろ事故っててつらいけど, 上のリンクをたどれば大丈夫。
 
 
 ###[Livereload](http://livereload.com/)が発火するまで
