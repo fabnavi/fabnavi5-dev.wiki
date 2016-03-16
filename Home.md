@@ -54,6 +54,7 @@ $ vagrant plugin install vagrant-vbox-snapshot
 ```sh
 $ git clone git@github.com:fabnavi/fabnavi5-dev.git
 $ cd fabnavi5-dev
+$ mkdir data
 $ vagrant up
 ```
 
