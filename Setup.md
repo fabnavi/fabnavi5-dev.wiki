@@ -14,22 +14,12 @@ $ vagrant plugin install vagrant-chef-zero
 $ vagrant plugin install vagrant-vbox-snapshot
 ```
 
-このリポジトリを clone して、`vagrant up` を実行してください。
+
 ```sh
 $ git clone git@github.com:fabnavi/fabnavi5-dev.git
 $ cd fabnavi5-dev
-$ mkdir data
+$ git clone git@github.com:fabnavi/fabnavi5.git data
 $ vagrant up
-```
-
-fabnavi5 をリポジトリからダウンロードしてください。
-```sh
-$ cd data/
-$ git clone git@github.com:fabnavi/fabnavi5.git .
-```
-
-fabnavi5 をセットアップしてください。
-```sh
 $ vagrant ssh
 $ cd fabnavi5
 $ bundle install
@@ -43,7 +33,7 @@ $ npm run build
 
 Vagrantを起動して, Railsとgulpを立ち上げます
 ```sh
-$ vagrant up (初回のみ)
+$ vagrant up
 $ vagrant ssh
 $ cd fabnavi5
 $ bundle exec rails s -b 0.0.0.0
