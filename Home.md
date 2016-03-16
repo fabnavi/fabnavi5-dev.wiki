@@ -70,7 +70,8 @@ $ vagrant ssh
 $ cd fabnavi5
 $ bundle install
 $ npm install
-$ bundle exec rake db:setup
+$ bundle exec rake db:create
+$ bundle exec rake db:migrate
 $ npm run build
 ```
 
