@@ -6,9 +6,37 @@
 4. reload
 
 ##example
+install library (e.g. redux)
+```sh
+vagrant@fabnavi:~/fabnavi5$ npm install redux --save
+redux@3.4.0 node_modules/redux
+├── loose-envify@1.1.0 (js-tokens@1.0.3)
+├── lodash-es@4.9.0
+└── lodash@4.9.0
+vagrant@fabnavi:~/fabnavi5$
+```
 
-![](https://www.dropbox.com/s/uvfg5zmi0ls787h/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202016-04-11%2019.17.17.png)
+require it.
+```js
+var Redux = require('redux');
+```
 
-![](https://www.dropbox.com/s/kbzs3bo385ad2ow/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202016-04-11%2019.17.32.png)
+##そのた
+ npmでinstallのときsaveオプションをつけると```package.json```に書き込まれる
 
-![](https://www.dropbox.com/s/zo76vjfbfpyb616/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202016-04-11%2019.17.48.png)
+> -S, --save: Package will appear in your dependencies.
+
+[npm doc](https://docs.npmjs.com/cli/install)
+
+```node_modules``` の中身はgitにつっこむと重いし, native扱ってることもあるので, バージョンとかだけpackage.jsonに書いておいて, ```npm install```でライブラリをインストールするのが普通。
+
+---
+
+```require``` すると, ```node_modules/<library>/package.json```の中のmain属性にあるファイルが読み出される 
+
+
+
+
+
+
+
