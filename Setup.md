@@ -17,7 +17,7 @@ $ vagrant plugin install vagrant-vbox-snapshot
 
 
 ```sh
-$ git clone git@github.com:fabnavi/fabnavi5-dev.git
+$ git clone git@github.com:fabnavi/fabnavi5-dev.git || git clone https://github.com/fabnavi/fabnavi5-dev.git 
 $ cd fabnavi5-dev
 $ git checkout hrl7-separate-development-env
 $ git clone git@github.com:fabnavi/fabnavi5.git data
