@@ -3,7 +3,7 @@ Welcome to the fabnavi5-dev wiki!
 ##setup
 下記のものをインストールしてください。
 
-* VirtualBox：VirtualBox 4.3.26
+* [VirtualBox|https://www.virtualbox.org/wiki/Downloads]：VirtualBox 4.3.26
 * Vagrant：Vagrant 1.7.4
 * Chef：Chef Development Kit Version: 0.4.0
 
