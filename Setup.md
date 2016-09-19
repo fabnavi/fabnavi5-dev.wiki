@@ -3,9 +3,9 @@ Welcome to the fabnavi5-dev wiki!
 ##setup
 下記のものをインストールしてください。
 
-* VirtualBox(https://www.virtualbox.org/wiki/Downloads)：VirtualBox 4.3.26
-* Vagrant：Vagrant 1.7.4
-* Chef：Chef Development Kit Version: 0.4.0
+* [VirtualBox](https://www.virtualbox.org/wiki/Downloads)：VirtualBox 4.3.26
+* [Vagrant](https://www.vagrantup.com/downloads.html)：Vagrant 1.7.4
+* [Chef](https://www.chef.io/chef/)：Chef Development Kit Version: 0.4.0
 
 Vagrantをインストールしたら、以下のコマンドを実行してください。
 ```sh
