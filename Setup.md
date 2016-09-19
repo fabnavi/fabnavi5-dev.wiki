@@ -15,6 +15,7 @@ $ vagrant plugin install vagrant-chef-zero
 $ vagrant plugin install vagrant-vbox-snapshot
 ```
 
+- 以下，実行ディレクトリでフォルダを作成するので注意．
 
 ```sh
 $ git clone git@github.com:fabnavi/fabnavi5-dev.git || git clone https://github.com/fabnavi/fabnavi5-dev.git 
