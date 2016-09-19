@@ -23,7 +23,7 @@ $ cd fabnavi5-dev
 $ git checkout hrl7-separate-development-env　（※ブランチを変更．マスターはEC2の設定に使うため．）
 $ git clone git@github.com:fabnavi/fabnavi5.git data　もしくは git clone https://github.com/fabnavi/fabnavi5.git data
 $ vagrant up  （※環境構築．非常に時間がかかるので注意．）
-$ vagrant ssh
+$ vagrant ssh　（※CygwinやGit Shell等を使う）
 $ cd fabnavi5
 $ bundle install
 $ npm install
