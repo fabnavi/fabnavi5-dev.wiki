@@ -25,8 +25,8 @@ $ git clone git@github.com:fabnavi/fabnavi5.git data　もしくは git clone ht
 $ vagrant up  （※環境構築．非常に時間がかかるので注意．）
 $ vagrant ssh　（※CygwinやGit Shell等を使う）
 $ cd fabnavi5
-$ bundle install
-$ npm install
+$ bundle install　（※Rubyインストール）
+$ npm install　（※Webクライアント用のNode.js関係インストール）
 $ bundle exec rake db:create
 $ bundle exec rake db:migrate
 $ npm run build
