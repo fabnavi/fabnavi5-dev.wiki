@@ -26,6 +26,7 @@ $ vagrant up  （※環境構築．非常に時間がかかるので注意．）
 $ vagrant ssh　（※CygwinやGit Shell等を使う）
 $ cd fabnavi5
 $ bundle install　（※Rubyインストール）
+($ sudo $(which npm) install -g npm) ※NPMのバージョンをアップデート（これをしないと次でこけるかも？）
 $ npm install　（※Webクライアント用のNode.js関係インストール）
 $ bundle exec rake db:create
 $ bundle exec rake db:migrate
