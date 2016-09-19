@@ -20,7 +20,7 @@ $ vagrant plugin install vagrant-vbox-snapshot
 ```sh
 $ git clone git@github.com:fabnavi/fabnavi5-dev.git || git clone https://github.com/fabnavi/fabnavi5-dev.git 
 $ cd fabnavi5-dev
-$ git checkout hrl7-separate-development-env
+$ git checkout hrl7-separate-development-env　（※ブランチを変更．マスターはEC2の設定に使うため．）
 $ git clone git@github.com:fabnavi/fabnavi5.git data
 $ vagrant up
 $ vagrant ssh
