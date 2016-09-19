@@ -22,7 +22,7 @@ $ git clone git@github.com:fabnavi/fabnavi5-dev.git もしくは git clone https
 $ cd fabnavi5-dev
 $ git checkout hrl7-separate-development-env　（※ブランチを変更．マスターはEC2の設定に使うため．）
 $ git clone git@github.com:fabnavi/fabnavi5.git data　もしくは git clone https://github.com/fabnavi/fabnavi5.git data
-$ vagrant up
+$ vagrant up  （※環境構築．非常に時間がかかるので注意．）
 $ vagrant ssh
 $ cd fabnavi5
 $ bundle install
